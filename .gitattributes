@@ -7,3 +7,6 @@
 /TEST4.dng filter=lfs diff=lfs merge=lfs -text
 /TEST5.ORF filter=lfs diff=lfs merge=lfs -text
 /TEST6.dng filter=lfs diff=lfs merge=lfs -text
+/raw-pixls-us/*.RAF filter=lfs diff=lfs merge=lfs -text
+/raw-pixls-us/*.NEF filter=lfs diff=lfs merge=lfs -text
+/raw-pixls-us/*.cr2 filter=lfs diff=lfs merge=lfs -text
